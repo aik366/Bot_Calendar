@@ -19,20 +19,7 @@ from config import BOT_TOKEN
 # Функция создания календаря (без CallbackData, всё через строки)
 def create_calendar(year: int, month: int) -> InlineKeyboardMarkup:
     cal = calendar.monthcalendar(year, month)
-    months = [
-        "Янв",
-        "Фев",
-        "Мар",
-        "Апр",
-        "Май",
-        "Июн",
-        "Июл",
-        "Авг",
-        "Сен",
-        "Окт",
-        "Ноя",
-        "Дек",
-    ]
+    months = ["Янв", "Фев", "Март", "Апр", "Май", "Июнь", "Июль", "Авг", "Сен", "Окт", "Ноя", "Дек"]
     month_name = months[month - 1]
 
     # Строка навигации: кодируем действие и параметры через ":"
